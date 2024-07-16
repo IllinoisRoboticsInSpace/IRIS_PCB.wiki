@@ -10,7 +10,7 @@ For Windows users, you should look for "Terminal" or "Windows Powershell" in you
 
 ```1. pwd```
 
-Stands for "Print Working Directory". Basically prints which folder you're at. 
+Stands for "Print Working Directory". This prints which folder you're at. 
 
 ![pwd_win](https://github.com/IllinoisRoboticsInSpace/IRIS_PCB/assets/41284146/30527718-be8c-4048-b2fa-4ff8bf25aa73)
 
@@ -28,9 +28,9 @@ In this case, my computer is returning all the folders and files under the C:\Us
 
 ```3. cd```
 
-Stands for change directory. You can use this to access other directories. 
+Stands for "Change Directory". You can use this to access other directories. 
 
-For example: I can use ```cd IRIS_PCB``` to access that specific folder. See how I am in a different directory now. 
+For example: I can use ```cd IRIS_PCB``` to access that specific folder. Notice how I am in a different directory now. 
 
 ![cd_1_win](https://github.com/IllinoisRoboticsInSpace/IRIS_PCB/assets/41284146/82f375cd-cf6c-419e-8d7b-ceeec8f372a2)
 
@@ -38,13 +38,13 @@ Suppose I want to go back to the previous directory, I can use ```cd ..```
 
 ![cd_2_win](https://github.com/IllinoisRoboticsInSpace/IRIS_PCB/assets/41284146/aab92f7b-71ae-4c56-985d-5ed0e03b74d5)
 
-Special case: If you're folder name contains spaces, you will use single quotation marks around the file to prevent any errors. For example, if your file is called "My File", then you should use ```cd .\My File\```.
+Special case: If you're folder name contains spaces, you will use back slashes around the file to prevent any errors. For example, if your file is called "My File", then you should use ```cd .\My File\```.
 
 ```4. clear```
 
 Stands for... clear. This clears everything on your terminal so it doesn't look messy. 
 
-I believe that for Windows 10, you should use ```cls``` to clear terminal instead. However, I am not sure about this. If someone is using Windows 10, please double check and let us know if this is correct. 
+For Windows 10, you should use ```cls``` to clear terminal instead. 
 
 ```5. history```
 
@@ -52,7 +52,7 @@ Use this to look up past commands you've used. This may or may not be useful for
 
 There are a lot more commands, but we will skip those for the purpose of this document. For more information, please refer to the link below. 
 
-Again, there are a lot more commands, but we will skip those for the purpose of this document. For more information, please refer to the link below. 
+Again, there are a lot more commands, but these are the commands you'll need the most for this GitHub repository. For more information, please refer to the link below. 
 
 For Windows users: https://www.freecodecamp.org/news/command-line-commands-cli-tutorial/
 
@@ -60,7 +60,7 @@ For Windows users: https://www.freecodecamp.org/news/command-line-commands-cli-t
 
 ```1. pwd```
 
-Stands for "Print Working Directory". Basically prints which folder you're at. 
+Stands for "Print Working Directory". This prints which folder you're at. 
 
 <img width="378" alt="pwd" src="https://github.com/IllinoisRoboticsInSpace/IRIS_PCB/assets/41284146/931de2f1-a75c-4ce7-9336-1cff535a1152">
 
@@ -78,7 +78,7 @@ In this case, my computer is returning all the folders and files under the /User
 
 ```3. cd```
 
-Stands for change directory. You can use this to access other directories. 
+Stands for "Change Directory". You can use this to access other directories. 
 
 For example: I can use ```cd IRIS_PCB``` to access that specific folder. See how I am in a different directory now. 
 
