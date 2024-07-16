@@ -139,7 +139,7 @@ __Step 1: PULL BEFORE PUSH!!!__
 
 The first thing you want to do, and the most important thing of all, is ```git pull```. 
 
-Since we are the 20-people team, many people are constantly pushing new files into our repositories. Therefore, if you do not pull before push, you might overwrite other's work. It is also good practice to pull before push. 
+Since we are a 20-people team, many people are constantly pushing new files into our repositories. Therefore, if you do not pull before push, you might overwrite other's work. It is also good practice to pull before push. 
 
 __Step 2: Go to the correct branch__
 
