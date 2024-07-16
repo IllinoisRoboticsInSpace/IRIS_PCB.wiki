@@ -50,9 +50,7 @@ For Windows 10, you should use ```cls``` to clear terminal instead.
 
 Use this to look up past commands you've used. This may or may not be useful for you. 
 
-There are a lot more commands, but we will skip those for the purpose of this document. For more information, please refer to the link below. 
-
-Again, there are a lot more commands, but these are the commands you'll need the most for this GitHub repository. For more information, please refer to the link below. 
+There are a lot more commands. For more information, please refer to the link below. 
 
 For Windows users: https://www.freecodecamp.org/news/command-line-commands-cli-tutorial/
 
@@ -88,7 +86,7 @@ Suppose I want to go back to the previous directory, I can use ```cd ..```
 
 <img width="424" alt="cd_2" src="https://github.com/IllinoisRoboticsInSpace/IRIS_PCB/assets/41284146/47ba7503-fe38-4914-af2c-f95c19be0fe0">
 
-Special case: If you're folder name contains spaces, you will use backslash to prevent the terminal from returning a bug. 
+Special case: If you're folder name contains spaces, you will add a backslash in front of the space to prevent the terminal from returning a bug. 
 
 <img width="491" alt="backslash" src="https://github.com/IllinoisRoboticsInSpace/IRIS_PCB/assets/41284146/3918b882-0572-45f4-9e80-56d78e895618">
 
@@ -100,7 +98,7 @@ Stands for... clear. This clears everything on your terminal so it doesn't look 
 
 Use this to look up past commands you've used. This may or may not be useful for you. 
 
-Again, there are a lot more commands, but we will skip those for the purpose of this document. For more information, please refer to the link below. 
+Again, there are a lot more commands. For more information, please refer to the link below. 
 
 Mac Terminal Guide: https://www.taniarascia.com/how-to-use-the-command-line-for-apple-macos-and-linux/
 
@@ -109,9 +107,9 @@ Mac Terminal Guide: https://www.taniarascia.com/how-to-use-the-command-line-for-
 
 __Step 1:__ Download the latest version of Git. Link: https://git-scm.com/downloads 
 
-Once it is downloaded, you will want to click on it and install. (For settings, just use recommended for everything.)
+Once it is downloaded, click on it to install. (For settings, just use the recommended ones for everything.)
 
-__Step 2:__ To verify that you've succesfully installed git, I would type ```git --version``` on terminal. This should return the version of Git you have. If no errors are shown, git has been successfully installed. 
+__Step 2:__ To verify that you've successfully installed git, I would type ```git --version``` on terminal. This should return the version of Git you have. If no errors are shown, git has been successfully installed. 
 
 __Step 3:__ Setup Github username and email
 
@@ -159,11 +157,11 @@ If you're not in the correct branch, use ```git checkout <branch_name>``` to mov
 
 Keep in mind that you should never try to push onto the main branch. Only the team leads have permission to edit the main branch. This is to prevent individual project teams from editing the same files and also to hide the main branch from all the unfinished projects. 
 
-Here is a brief idea of Github branches. The master branch is our main branch, and we can add as many branches as we like. 
+Here is a brief idea of Github branches. The master branch is our main branch, and you can add as many branches as we like. 
 
 ![branch idea](https://github.com/IllinoisRoboticsInSpace/IRIS_PCB/assets/41284146/293c0591-5205-4626-9e22-7e2ceba21199)
 
-Once we are done with our project, we will make a "Pull Request" to the main branch to merge the two branches. Refer to Part 4 for more information. 
+Once your team is done with the project, you will make a "Pull Request" to the main branch to merge the two branches. Refer to Part 4 for more information. 
 
 For more information on Git Branches, feel free to refer to https://www.youtube.com/watch?v=QV0kVNvkMxc&ab_channel=NetNinja
 
@@ -203,8 +201,10 @@ If your project team has finished your design for the PCB, you should make a pul
 
 Click on Pull Requests > New Pull Request.
 
-In here, you should select the branch you are pull from (Usually your project branch), and the the branch it should merge into (Usually the main branch). 
+In here, you should select the branch you are pulling from (Usually your project branch), and the the branch it should merge into (Usually the main branch). 
 
-Next, click on Create Pull Request. For the comments, you could write something explaining your circuits, although it is fine to leave it blank as well. 
+Next, click on Create Pull Request. For the comments, you would normally have to explain what you've done, but it's not necessary for our purposes. (I will haunt you down to explain the circuits anyway :))
 
-Once you've written your comments, click on Create Pull Request. This will send an email to the project leads, which they will look over the files and decide whether to merge the files or not. 
+Finally, click on Create Pull Request. 
+
+That's it! You've completed your project! 
