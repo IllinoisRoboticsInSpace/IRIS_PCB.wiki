@@ -12,7 +12,7 @@ For Windows users, you should look for "Terminal" or "Windows Powershell" in you
 
 Stands for "Print Working Directory". This prints which folder you're at. 
 
-![pwd_win](https://github.com/IllinoisRoboticsInSpace/IRIS_PCB/assets/41284146/30527718-be8c-4048-b2fa-4ff8bf25aa73)
+<img width="378" alt="pwd_win" src="https://github.com/IllinoisRoboticsInSpace/IRIS_PCB/assets/41284146/30527718-be8c-4048-b2fa-4ff8bf25aa73">
 
 When you first open Terminal and type pwd, it will return: 
 
@@ -22,7 +22,7 @@ When you first open Terminal and type pwd, it will return:
 
 Stands for "List files". Prints all the folders you're able to access given the folder you're in currently. 
 
-![ls_win](https://github.com/IllinoisRoboticsInSpace/IRIS_PCB/assets/41284146/d1fcb1de-39ef-4749-a8d0-01d576525f9c)
+<img width="386" alt="ls_win" src="https://github.com/IllinoisRoboticsInSpace/IRIS_PCB/assets/41284146/d1fcb1de-39ef-4749-a8d0-01d576525f9c">
 
 In this case, my computer is returning all the folders and files under the C:\Users\linhe directory. 
 
